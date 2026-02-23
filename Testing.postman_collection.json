@@ -1,0 +1,142 @@
+{
+  "info": {
+    "_postman_id": "8632e7df-636e-4b9f-aa04-bd51ac08bef9",
+    "name": "Testing",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+    "_exporter_id": "29192701",
+    "_collection_link": "https://go.postman.co/collection/29192701-8632e7df-636e-4b9f-aa04-bd51ac08bef9?source=collection_link"
+  },
+  "item": [
+    {
+      "name": "Email Microservice API Tests",
+      "request": {
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n\"to\": \" \",\r\n\"subject\": \"Welcome!\",\r\n\"body\": \"Thanks for signing up.\"\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "/send-email",
+          "path": [
+            "send-email"
+          ]
+        }
+      },
+      "response": [
+        {
+          "name": "Email Microservice API Tests",
+          "originalRequest": {
+            "method": "POST",
+            "header": [],
+            "body": {
+              "mode": "raw",
+              "raw": "{\r\n\r\n  \"message\": \"Job accepted into queue\"\r\n\r\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "/send-email",
+              "path": [
+                "send-email"
+              ]
+            }
+          },
+          "status": "Accepted",
+          "code": 202,
+          "_postman_previewlanguage": "json",
+          "header": [
+            {
+              "key": "Content-Type",
+              "value": "application/json",
+              "description": "",
+              "type": "text"
+            }
+          ],
+          "cookie": [
+            {
+              "expires": "Invalid Date",
+              "domain": "",
+              "path": ""
+            }
+          ],
+          "body": ""
+        },
+        {
+          "name": "Email Microservice API Tests",
+          "originalRequest": {
+            "method": "POST",
+            "header": [],
+            "body": {
+              "mode": "raw",
+              "raw": "{\r\n  \"error\": \"Recipient is required\"\r\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "/send-email",
+              "path": [
+                "send-email"
+              ]
+            }
+          },
+          "code": 400,
+          "_postman_previewlanguage": "",
+          "header": [],
+          "cookie": [
+            {
+              "expires": "Invalid Date",
+              "domain": "",
+              "path": ""
+            }
+          ],
+          "body": ""
+        },
+        {
+          "name": "Email Microservice API Tests",
+          "originalRequest": {
+            "method": "POST",
+            "header": [],
+            "body": {
+              "mode": "raw",
+              "raw": "{\r\n  \"error\": \"Queue is full\"\r\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "/send-email",
+              "path": [
+                "send-email"
+              ]
+            }
+          },
+          "code": 503,
+          "_postman_previewlanguage": "",
+          "header": [],
+          "cookie": [
+            {
+              "expires": "Invalid Date",
+              "domain": "",
+              "path": ""
+            }
+          ],
+          "body": ""
+        }
+      ]
+    }
+  ]
+}
